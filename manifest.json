@@ -1,0 +1,19 @@
+{
+  "name": "GOOD LUCK 36 BUS",
+  "short_name": "GOOD LUCK 36 BUS",
+  "start_url": "https://goodluckbusbookingchat.netlify.app/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "description": "36 Seater Sleeper Bus Booking and Seat Chart System",
+  "icons": [
+    {
+      "src": "https://kalaniyai-hub.github.io/goodluck-36bus-policy/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
