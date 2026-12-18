@@ -6,7 +6,7 @@
   "orientation": "any",
   "scope": "/",
   "short_name": "GOOD LUCK 36 BUS",
-  "start_url": "/",
+  "start_url": "https://goodluckbusbookingchat.netlify.app/",
   "theme_color": "#ffffff",
   "icons": [
     {
@@ -21,6 +21,18 @@
       "is512x512": false,
       "is256x256": false,
       "is192x192": false
+    },
+    {
+      "src": "https://goodluckbusbookingchat.netlify.app/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://goodluckbusbookingchat.netlify.app/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
     }
   ],
   "description": "36 Seater Sleeper Bus Booking and Seat Chart System"
